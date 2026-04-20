@@ -6,7 +6,6 @@ specializing in modular SDK ecosystems, design systems, and
 CI/CD automation. 3+ years shipping apps with full release 
 lifecycle ownership on **Google Play & App Store**.
 
-🌍 Based in Tunisia — open to relocation & visa sponsorship  
 🔗 [Portfolio](https://abir739.github.io/MyPortfolio/) • 
 [LinkedIn](https://www.linkedin.com/in/abir-cherif-931770202/) • 
 [GitHub](http://github.com/abir739)
