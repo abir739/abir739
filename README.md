@@ -50,15 +50,6 @@ specializing in Clean Architecture, design systems, and CI/CD automation.
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=abir739&show_icons=true&theme=radical&count_private=true" alt="Abir's GitHub Stats" height="150"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abir739&theme=radical" alt="GitHub Streak" height="150"/>
-</p>
-
----
-
 ### 🎯 Current Focus
 - **Deep dive into Native Android**: Mastering Kotlin, Jetpack Compose, and modern Android architecture
 - **Building production-grade apps**: Focus on performance, testing, and scalability
