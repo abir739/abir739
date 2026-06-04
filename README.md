@@ -1,22 +1,28 @@
-Mobile Engineer building production-grade Flutter & Native Android applications.
+# 👋 Hi, I'm Abir Cherif
+
+**Mobile Engineer** building cross-platform (Flutter) and native Android (Kotlin) apps.  
+📍 Tunisia · UTC+01:00
 
 ---
 
-**Stack**
+### Stack
 
-Mobile — Flutter · Dart · Kotlin · Jetpack Compose · Riverpod · Provider · GoRouter
+**Mobile** — Flutter · Dart · Kotlin · Jetpack Compose · GoRouter  
+**State Management** — Riverpod · Provider · GetX · StateFlow  
+**Architecture** — Clean Architecture · MVVM · Repository Pattern  
+**Backend & Cloud** — Firebase (Auth, Firestore, Cloud Messaging) · REST APIs · WebSockets  
+**Local Storage** — Room · Hive · SharedPreferences  
+**Networking** — Dio · Retrofit  
+**CI/CD & Tools** — Git · GitHub Actions · GitLab CI/CD · Fastlane · Postman  
+**Native Android** — CameraX · ML Kit · Hilt · Coroutines · Flow  
 
-Architecture — Clean Architecture · MVVM · Dependency Injection (GetIt · Hilt)
+<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="Firebase" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab" width="40" height="40" style="margin: 5px;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" style="margin: 5px;"/> </p>
 
-Native Android — CameraX · ML Kit · Room · Coroutines · StateFlow
+---
 
-Cloud & Backend — Firebase (Auth, Firestore, Cloud Messaging, App Distribution) · REST APIs · WebSockets
+### Currently
 
-Storage — Room · Hive · SharedPreferences
-
-CI/CD & Tools — GitLab CI/CD · GitHub Actions · Fastlane · Multi-flavor Builds
-
-Release — App Store & Google Play · Code Signing · Store Compliance
+ Deepening **Native Android** (Kotlin + Jetpack Compose) while continuing to excel in **Flutter**
 
 ---
 
