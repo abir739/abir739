@@ -5,17 +5,6 @@
 
 ---
 
-### ⭐ Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Job Fit](https://github.com/abir739/job-fit)** · [live demo](https://abir739.github.io/job-fit/) | Checks if a job fits my CV: match score, APPLY / CAUTION / SKIP verdict, skill gaps and a streamed cover letter. Finds and ranks real job ads with Gemini function calling. Tested in CI on Chrome and an Android emulator. | Flutter (web & Android) · Riverpod · Supabase Edge Functions · TypeScript · PostgreSQL · Gemini · GitHub Actions · Sentry |
-| **[FieldPilot](https://github.com/abir739/fieldpilot)** | Offline-first app for field inspections: QR scan, checklist, photos and notes, synced with Supabase (outbox, idempotent push, conflict handling). | Flutter · Supabase |
-| **[ImageFlow](https://github.com/abir739/imageflow_flutter)** | On-device photo privacy and document scanning: blurs faces, strips location data, flattens pages and saves a PDF with OCR text. | Flutter · ML Kit · OpenCV · GetX · Clean Architecture |
-| **[BLE Proximity Tracker](https://github.com/abir739/ble-proximity-tracker)** | Real-time RSSI-based proximity tracking with out-of-range alerts, through a native Kotlin BLE layer. | Flutter · Kotlin · Platform Channels · BLE |
-
----
-
 ### 🛠️ Tech stack
 
 **Mobile** — Flutter · Dart · Kotlin · Jetpack Compose · GoRouter · Platform Channels  
@@ -26,17 +15,22 @@
 **Connectivity** — Bluetooth LE (GATT) · BroadcastReceiver  
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="Firebase" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,firebase,supabase,ts,postgres,githubactions,gitlab,figma" alt="Flutter, Dart, Kotlin, Android Studio, Firebase, Supabase, TypeScript, PostgreSQL, GitHub Actions, GitLab, Figma"/>
+</p>
+
+---
+
+### 📊 GitHub stats
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=abir739&layout=compact&theme=dark&hide_border=true&hide=javascript,c%2B%2B,cmake,html,c,swift">
+    <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abir739&layout=compact&hide_border=true&hide=javascript,c%2B%2B,cmake,html,c,swift">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=abir739&theme=dark&hide_border=true">
+    <img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=abir739&hide_border=true">
+  </picture>
 </p>
 
 ---
